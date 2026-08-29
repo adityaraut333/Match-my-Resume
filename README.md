@@ -2,7 +2,7 @@
 
 An AI-powered resume optimization tool that analyzes resume alignment against job descriptions, identifies skill gaps, rewrites weak experience bullets without inventing details, and generates tailored cover letters.
 
-🚀 **[Live Demo App](PASTE_YOUR_LOVABLE_LIVE_URL_HERE)**
+🚀 **[Live Demo App](https://resume-radar-33.lovable.app/)**
 
 ---
 
